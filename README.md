@@ -1,9 +1,9 @@
 # Horaire des cours — Sujet 14 (TP Flutter L3 Informatique)
 
 ## Membres du groupe
-- Nom Prenom 1
-- Nom Prenom 2
-- Nom Prenom 3
+- SHAMBA MIKOBI DAVID
+- MAVOKA MAYAKASA DANIEL
+- MATSHIMBA KASENDWE MARDOCHEE
 
 ## Sujet
 **Sujet 14 : Horaire des cours**
